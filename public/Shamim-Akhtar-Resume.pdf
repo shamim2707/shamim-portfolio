@@ -1,0 +1,82 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 5277 >>
+stream
+BT /F2 20 Tf 0.08 0.11 0.18 rg 1 0 0 1 50 752 Tm (SHAMIM AKHTAR) Tj ET
+BT /F2 10 Tf 0.25 0.33 0.62 rg 1 0 0 1 50 736 Tm (Front-End Web Developer | Cloud & Security \(BCA\) | OCI Certified Practitioner) Tj ET
+BT /F1 9 Tf 0.32 0.36 0.44 rg 1 0 0 1 50 722 Tm (Kolkata, West Bengal, India  |  shamim2707@gmail.com  |  Languages: English, Hindi, Urdu) Tj ET
+BT /F2 10.5 Tf 0.22 0.30 0.65 rg 1 0 0 1 50 706 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.80 0.84 0.92 RG 0.7 w 50 701 m 562 701 l S
+BT /F1 9.5 Tf 0.18 0.20 0.25 rg 1 0 0 1 50 688 Tm (Front-End Web Developer and BCA in Cloud and Security candidate \(8.84 CGPA, Amity University) Tj ET
+BT /F1 9.5 Tf 0.18 0.20 0.25 rg 1 0 0 1 50 675 Tm (Online\) with four Oracle Cloud Infrastructure \(OCI\) certifications across Foundations,) Tj ET
+BT /F1 9.5 Tf 0.18 0.20 0.25 rg 1 0 0 1 50 662 Tm (Developer, DevOps, and Multicloud Architecture. Contributed at TCS iON to building a CAPTCHA) Tj ET
+BT /F1 9.5 Tf 0.18 0.20 0.25 rg 1 0 0 1 50 649 Tm (verification service using containerization, Jenkins, and CI/CD pipelines.) Tj ET
+BT /F2 10.5 Tf 0.22 0.30 0.65 rg 1 0 0 1 50 626 Tm (EXPERIENCE & KEY PROJECT) Tj ET
+0.80 0.84 0.92 RG 0.7 w 50 621 m 562 621 l S
+BT /F2 10 Tf 0.08 0.11 0.18 rg 1 0 0 1 50 608 Tm (TCS iON - Web Security & DevOps Project Contributor) Tj ET
+BT /F1 9 Tf 0.35 0.40 0.48 rg 1 0 0 1 470 608 Tm (Aug 2025 - Oct 2025) Tj ET
+BT /F2 9 Tf 0.24 0.28 0.36 rg 1 0 0 1 50 595 Tm (Project: Understanding CAPTCHA - Build a CAPTCHA Service that Secures a Simple Web-Based Application) Tj ET
+BT /F1 9.2 Tf 0.18 0.20 0.25 rg 1 0 0 1 58 582 Tm (- Developed a CAPTCHA service to enhance security and user protection for a web-based) Tj ET
+BT /F1 9.2 Tf 0.18 0.20 0.25 rg 1 0 0 1 58 569.5 Tm (  application.) Tj ET
+BT /F1 9.2 Tf 0.18 0.20 0.25 rg 1 0 0 1 58 557 Tm (- Mitigated unauthorized access and automated bot attacks through user identity) Tj ET
+BT /F1 9.2 Tf 0.18 0.20 0.25 rg 1 0 0 1 58 544.5 Tm (  verification.) Tj ET
+BT /F1 9.2 Tf 0.18 0.20 0.25 rg 1 0 0 1 58 532 Tm (- Worked with containerization, Jenkins, and CI/CD pipelines in collaboration with the) Tj ET
+BT /F1 9.2 Tf 0.18 0.20 0.25 rg 1 0 0 1 58 519.5 Tm (  engineering team.) Tj ET
+BT /F2 10.5 Tf 0.22 0.30 0.65 rg 1 0 0 1 50 497 Tm (TECHNICAL SKILLS) Tj ET
+0.80 0.84 0.92 RG 0.7 w 50 492 m 562 492 l S
+BT /F1 9.2 Tf 0.18 0.20 0.25 rg 1 0 0 1 58 479 Tm (- Frontend & Web: HTML5, CSS3, JavaScript, Front-End Web Development, WordPress Core &) Tj ET
+BT /F1 9.2 Tf 0.18 0.20 0.25 rg 1 0 0 1 58 466.5 Tm (  Custom Development, Headless WordPress & API Integrations.) Tj ET
+BT /F1 9.2 Tf 0.18 0.20 0.25 rg 1 0 0 1 58 454 Tm (- Cloud Computing: Oracle Cloud Infrastructure \(OCI\), Google Cloud Platform \(GCP\), Amazon) Tj ET
+BT /F1 9.2 Tf 0.18 0.20 0.25 rg 1 0 0 1 58 441.5 Tm (  Web Services \(AWS\), Enterprise Cloud Hosting & Compute, Object Storage.) Tj ET
+BT /F1 9.2 Tf 0.18 0.20 0.25 rg 1 0 0 1 58 429 Tm (- DevOps & Infrastructure: CI/CD Pipelines, Jenkins, Containerization, LEMP/LAMP Stack,) Tj ET
+BT /F1 9.2 Tf 0.18 0.20 0.25 rg 1 0 0 1 58 416.5 Tm (  Linux Administration, CDN & Edge Performance, DNS & Traffic Management.) Tj ET
+BT /F1 9.2 Tf 0.18 0.20 0.25 rg 1 0 0 1 58 404 Tm (- Databases & Tools: SQL, Managed Cloud Databases, Performance Optimization, Database) Tj ET
+BT /F1 9.2 Tf 0.18 0.20 0.25 rg 1 0 0 1 58 391.5 Tm (  Caching, MS Word, MS Excel, Salesforce, CRM.) Tj ET
+BT /F2 10.5 Tf 0.22 0.30 0.65 rg 1 0 0 1 50 369 Tm (EDUCATION) Tj ET
+0.80 0.84 0.92 RG 0.7 w 50 364 m 562 364 l S
+BT /F1 9.2 Tf 0.18 0.20 0.25 rg 1 0 0 1 58 351 Tm (- Bachelor of Computer Applications \(BCA\) in Cloud and Security | Amity University Online |) Tj ET
+BT /F1 9.2 Tf 0.18 0.20 0.25 rg 1 0 0 1 58 338.5 Tm (  Jul 2023 - Aug 2026 | 8.84 CGPA) Tj ET
+BT /F1 9.2 Tf 0.18 0.20 0.25 rg 1 0 0 1 58 326 Tm (- ITI COPA \(Computer Operator & Programming Assistant\) | NCVT | 2023 | 82.12% \(493/600\)) Tj ET
+BT /F1 9.2 Tf 0.18 0.20 0.25 rg 1 0 0 1 58 313.5 Tm (- Bachelor of Arts \(B.A.\) in General | Maulana Azad National Urdu University | 2021 | 62.62%) Tj ET
+BT /F1 9.2 Tf 0.18 0.20 0.25 rg 1 0 0 1 58 301 Tm (- Higher Secondary \(12th, Science\) | WBCHSE | 2014 | 42.40% | Matriculation \(10th\) | WBBSE |) Tj ET
+BT /F1 9.2 Tf 0.18 0.20 0.25 rg 1 0 0 1 58 288.5 Tm (  2010 | 48.63%) Tj ET
+BT /F2 10.5 Tf 0.22 0.30 0.65 rg 1 0 0 1 50 266 Tm (CERTIFICATIONS & ACHIEVEMENTS) Tj ET
+0.80 0.84 0.92 RG 0.7 w 50 261 m 562 261 l S
+BT /F1 9.2 Tf 0.18 0.20 0.25 rg 1 0 0 1 58 248 Tm (- Certified Multicloud Architect Professional - Oracle \(OCI 2025\)) Tj ET
+BT /F1 9.2 Tf 0.18 0.20 0.25 rg 1 0 0 1 58 235.5 Tm (- Oracle Cloud Certified DevOps Professional - Oracle \(OCI\)) Tj ET
+BT /F1 9.2 Tf 0.18 0.20 0.25 rg 1 0 0 1 58 223 Tm (- Oracle Cloud Certified Developer Professional - Oracle \(OCI 2025\)) Tj ET
+BT /F1 9.2 Tf 0.18 0.20 0.25 rg 1 0 0 1 58 210.5 Tm (- Oracle Cloud Certified Foundations Associate - Oracle \(OCI\)) Tj ET
+BT /F1 9.2 Tf 0.18 0.20 0.25 rg 1 0 0 1 58 198 Tm (- Computer Operator & Programming Assistant \(COPA ITI\) - NCVT \(2023\)) Tj ET
+BT /F1 9.2 Tf 0.18 0.20 0.25 rg 1 0 0 1 58 185.5 Tm (- Naukri Campus Young Trunks 2025 - Naukri.com \(Sep 2025\) | Scored 97.99%, All India Rank) Tj ET
+BT /F1 9.2 Tf 0.18 0.20 0.25 rg 1 0 0 1 58 173 Tm (  10,269) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5725
+%%EOF
